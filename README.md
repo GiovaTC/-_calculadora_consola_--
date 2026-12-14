@@ -2,6 +2,8 @@
 
 <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/1c7e7e33-a52b-4856-a0bc-6f496845e512" />
 
+<img width="1278" height="1079" alt="image" src="https://github.com/user-attachments/assets/be68a901-2229-4beb-b8e3-51afed571d6e" />
+    
 ```
 
 calculadora de consola en Java, utilizando IntelliJ IDEA y Java 21 .
